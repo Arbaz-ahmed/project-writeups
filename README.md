@@ -1,6 +1,6 @@
 # University project write-ups
 
-Short write-ups of three university projects: what I did, what I found and where the results are weak. They are PDFs and figures only. The code isn't public because these are coursework, so it's **available on request**.
+Short write-ups of four university projects: what I did, what I found and where the results are weak. They are PDFs and figures only. The code isn't public because these are coursework, so it's **available on request**.
 
 I'm Arbaz, an MEng Mechanical Engineering with Aeronautics student at the University of Glasgow, looking for summer 2027 internships in engineering or finance. My public code projects are listed on my [profile](https://github.com/Arbaz-ahmed).
 
@@ -27,6 +27,14 @@ A finite element study of a 3D aluminium bearing bracket: mesh convergence, 2D a
 [Read the summary](bracket-fea/bearing-bracket-fea-summary.pdf)
 
 ![Von Mises contour, bolted model](bracket-fea/2_bolted_wm.png)
+
+## Servo motor position control (MATLAB, Simulink)
+
+A control lab on a Quanser Qube-Servo 2 motor. We modelled the motor, designed a lead compensator and tested it in simulation and on the real hardware. The higher gain tracked well but asked for about 22 V, so we added saturation to stay inside the 10 V limit. Our calculated delay margin matched the simulation: stable at 0.020 s of delay, unstable at 0.025 s. The model ignores friction, which probably explains the gap at low gain.
+
+[Read the summary](servo-control/servo-motor-control-summary.pdf)
+
+![Real motor with the voltage held to 10 V](servo-control/real-motor-saturation.png)
 
 ## Notes
 
